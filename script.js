@@ -1,31 +1,31 @@
-// script.js
+
 document.addEventListener('DOMContentLoaded', () => {
     // === HERO SLIDER WITH NEXT/PREV, PAGINATION, AUTOPLAY ===
     try {
         const swiper = new Swiper('.hero-swiper', {
-            loop: true,                    // Vòng lặp
+            loop: true,                    
             autoplay: {
-                delay: 4000,               // 4 giây/slide
+                delay: 4000,               
                 disableOnInteraction: false,
             },
-            speed: 800,                    // Hiệu ứng mượt
-            effect: 'fade',                // Hiệu ứng fade (giống Figma)
+            speed: 800,                    
+            effect: 'fade',               
             fadeEffect: { crossFade: true },
 
-            // Nút điều hướng
+          
             navigation: {
                 nextEl: '.swiper-button-next',
                 prevEl: '.swiper-button-prev',
             },
 
-            // Chấm tròn
+         
             pagination: {
                 el: '.swiper-pagination',
                 clickable: true,
                 dynamicBullets: true,
             },
 
-            // Responsive
+           
             breakpoints: {
                 768: { slidesPerView: 1 },
             }
